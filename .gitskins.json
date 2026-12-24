@@ -1,0 +1,9 @@
+{
+  "username": "ShaeeshB",
+  "theme": "github-dark",
+  "baseUrl": "https://www.gitskins.com",
+  "outputDir": ".gitskins",
+  "widgets": [
+    "card"
+  ]
+}
